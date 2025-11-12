@@ -70,7 +70,7 @@
  "image_field": "image",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-11-03 14:37:38.289132",
+ "modified": "2025-11-12 15:50:35.045037",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Article",
@@ -111,7 +111,6 @@
    "share": 1
   }
  ],
- "quick_entry": 1,
  "row_format": "Dynamic",
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",

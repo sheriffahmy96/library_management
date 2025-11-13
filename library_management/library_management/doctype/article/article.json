@@ -33,7 +33,8 @@
   {
    "fieldname": "author",
    "fieldtype": "Data",
-   "label": "Author"
+   "label": "Author",
+   "reqd": 1
   },
   {
    "fieldname": "description",
@@ -50,7 +51,7 @@
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",
-   "options": "Issued\nAvailable"
+   "options": "Available\nNot Available"
   },
   {
    "fieldname": "publisher",
@@ -70,7 +71,7 @@
  "image_field": "image",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-11-12 15:50:35.045037",
+ "modified": "2025-11-12 17:38:01.591063",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Article",

@@ -23,7 +23,8 @@
   {
    "fieldname": "last_name",
    "fieldtype": "Data",
-   "label": "Last Name"
+   "label": "Last Name",
+   "reqd": 1
   },
   {
    "fieldname": "full_name",
@@ -34,18 +35,20 @@
   {
    "fieldname": "email",
    "fieldtype": "Data",
-   "label": "Email Address"
+   "label": "Email Address",
+   "reqd": 1
   },
   {
    "fieldname": "phone",
    "fieldtype": "Data",
-   "label": "Phone"
+   "label": "Phone",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-11-12 15:50:53.805899",
+ "modified": "2025-11-13 11:47:03.270673",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Library Member",

@@ -47,7 +47,8 @@
    "fieldname": "type",
    "fieldtype": "Select",
    "label": "Type",
-   "options": "Issue\nReturn"
+   "options": "Issue\nReturn",
+   "reqd": 1
   },
   {
    "fieldname": "date",
@@ -61,7 +62,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-12 15:51:07.114714",
+ "modified": "2025-11-13 11:49:14.545934",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Library Transaction",

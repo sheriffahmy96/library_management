@@ -10,6 +10,8 @@
   "library_member",
   "type",
   "date",
+  "borrow_duration",
+  "proposed_return_date",
   "amended_from"
  ],
  "fields": [
@@ -55,14 +57,27 @@
    "fieldtype": "Date",
    "in_list_view": 1,
    "label": "Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "borrow_duration",
+   "fieldtype": "Select",
+   "label": "Borrow Duration",
+   "options": "1-week\n2-week",
    "reqd": 1
+  },
+  {
+   "fieldname": "proposed_return_date",
+   "fieldtype": "Date",
+   "label": "Proposed return date",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-13 11:49:14.545934",
+ "modified": "2025-11-13 16:03:01.608832",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Library Transaction",

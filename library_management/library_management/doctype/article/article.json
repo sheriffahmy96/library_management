@@ -8,13 +8,15 @@
  "field_order": [
   "article_name",
   "author",
-  "isbn",
-  "column_break_uc9z",
-  "status",
   "publisher",
   "image",
+  "column_break_uc9z",
+  "status",
+  "availability_stock_amount",
+  "initial_stock_amount",
   "section_break_n6np",
-  "description"
+  "description",
+  "isbn"
  ],
  "fields": [
   {
@@ -51,7 +53,8 @@
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",
-   "options": "Available\nNot Available"
+   "options": "Available\nNot Available",
+   "read_only": 1
   },
   {
    "fieldname": "publisher",
@@ -65,13 +68,25 @@
   {
    "fieldname": "section_break_n6np",
    "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "availability_stock_amount",
+   "fieldtype": "Int",
+   "label": "Availability Stock Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "initial_stock_amount",
+   "fieldtype": "Int",
+   "label": "Initial Stock Amount",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "image_field": "image",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-11-12 17:38:01.591063",
+ "modified": "2025-11-13 13:28:26.697060",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Article",

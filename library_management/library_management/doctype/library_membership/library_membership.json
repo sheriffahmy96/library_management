@@ -8,6 +8,7 @@
  "field_order": [
   "library_member",
   "full_name",
+  "membership_plan",
   "from_date",
   "to_date",
   "paid",
@@ -51,7 +52,8 @@
   {
    "fieldname": "to_date",
    "fieldtype": "Date",
-   "label": "To Date"
+   "label": "To Date",
+   "read_only": 1
   },
   {
    "default": "0",
@@ -59,13 +61,20 @@
    "fieldtype": "Check",
    "label": "Paid",
    "reqd": 1
+  },
+  {
+   "fieldname": "membership_plan",
+   "fieldtype": "Select",
+   "label": "Membership Plan",
+   "options": "1-year\n2-year\n3-year",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-13 11:48:31.486163",
+ "modified": "2025-11-13 14:25:04.356282",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Library Membership",
